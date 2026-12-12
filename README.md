@@ -13,6 +13,19 @@
 ### 과일 자르기
 ![과일 자르기 플레이 화면](screenshots/fruit-slice.png)
 
+## 테스트 환경
+
+Windows에서 Python 3.12로 두 게임의 웹캠 동작을 확인했습니다. 아래는 테스트 PC에 설치돼 있던 패키지 버전입니다.
+
+| 패키지 | 설치된 버전 |
+| --- | --- |
+| `mediapipe` | `1.3.0` |
+| `opencv-python` | `4.12.0.88` |
+| `opencv-contrib-python` | `5.1.0.95` |
+| `pygame` | `2.6.1` |
+
+테스트 PC에는 OpenCV 패키지 두 종류가 함께 설치돼 있었습니다. 위 표는 설치 내역이며, 두 패키지를 함께 설치하라는 뜻은 아닙니다.
+
 ## 통합 실행 (Windows, Python 3.12)
 
 1. PowerShell에서 `py -3.12 -m pip install opencv-python mediapipe pygame`을 실행합니다.
