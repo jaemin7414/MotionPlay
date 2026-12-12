@@ -1,5 +1,17 @@
 # MotionPlay
 
+웹캠으로 조작하는 미니게임 두 가지가 들어 있습니다.
+
+## 통합 실행 (Windows, Python 3.12)
+
+1. PowerShell에서 `py -3.12 -m pip install opencv-python mediapipe pygame`을 실행합니다.
+2. [자세 인식 모델](https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/1/pose_landmarker_lite.task)과 [손 인식 모델](https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task)을 `main.py` 옆에 저장합니다.
+3. `py -3.12 .\main.py`를 실행하고 게임을 선택합니다.
+
+- **1: 장애물 피하기**. 시작할 때 카메라 가운데에 서세요. 몸을 좌우로 움직이면 캐릭터가 이동하고 양손을 올리면 점프합니다. `R`로 다시 시작하면 가운데 위치도 다시 잡습니다.
+- **2: 과일 자르기**. 검지를 움직여 과일 위로 지나가면 잘립니다.
+- 게임 중 `R`: 다시 시작, `Esc`: 메뉴, `Q`: 종료.
+
 ## 웹캠으로 과일 자르기 (Windows)
 
 PowerShell에서 아래 패키지를 설치하고, [손 인식 모델](https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task)을 `play_slice.py` 옆에 `hand_landmarker.task`라는 이름으로 저장합니다. 이 게임에는 자세 인식 모델이 필요하지 않습니다.
@@ -9,7 +21,7 @@ py -3.12 -m pip install opencv-python mediapipe pygame
 py -3.12 .\play_slice.py
 ```
 
-웹캠 앞에서 검지를 움직이면 게임 화면의 초록색 점이 따라옵니다. 과일 위로 검지를 지나가게 하면 과일이 잘립니다. `R`은 다시 시작, `Q` 또는 `Esc`는 종료입니다. 카메라 테스트 창이 이미 열려 있으면 닫고 실행하세요.
+웹캠 앞에서 검지를 움직이면 게임 화면의 초록색 점이 따라옵니다. 과일 위로 검지를 지나가게 하면 과일이 잘립니다. `R`은 다시 시작, `Q` 또는 `Esc`는 종료입니다. 통합 메뉴에서 실행한 경우 `Esc`는 메뉴로 돌아갑니다. 카메라 테스트 창이 이미 열려 있으면 닫고 실행하세요.
 
 ## 웹캠 모션 입력 테스트 (Windows)
 
