@@ -1,5 +1,16 @@
 # MotionPlay
 
+## 웹캠으로 과일 자르기 (Windows)
+
+PowerShell에서 아래 패키지를 설치하고, [손 인식 모델](https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task)을 `play_slice.py` 옆에 `hand_landmarker.task`라는 이름으로 저장합니다. 이 게임에는 자세 인식 모델이 필요하지 않습니다.
+
+```powershell
+py -3.12 -m pip install opencv-python mediapipe pygame
+py -3.12 .\play_slice.py
+```
+
+웹캠 앞에서 검지를 움직이면 게임 화면의 초록색 점이 따라옵니다. 과일 위로 검지를 지나가게 하면 과일이 잘립니다. `R`은 다시 시작, `Q` 또는 `Esc`는 종료입니다. 카메라 테스트 창이 이미 열려 있으면 닫고 실행하세요.
+
 ## 웹캠 모션 입력 테스트 (Windows)
 
 Python 3.12와 웹캠이 필요합니다. PowerShell에서 아래 명령으로 의존성을 설치합니다.
