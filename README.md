@@ -2,6 +2,17 @@
 
 웹캠으로 조작하는 미니게임 두 가지가 들어 있습니다.
 
+## 게임 화면
+
+### 메뉴
+![MotionPlay 메뉴에서 두 게임 선택](screenshots/menu.png)
+
+### 장애물 피하기
+![장애물 피하기 플레이 화면](screenshots/dodge.png)
+
+### 과일 자르기
+![과일 자르기 플레이 화면](screenshots/fruit-slice.png)
+
 ## 통합 실행 (Windows, Python 3.12)
 
 1. PowerShell에서 `py -3.12 -m pip install opencv-python mediapipe pygame`을 실행합니다.
